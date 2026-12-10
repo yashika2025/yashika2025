@@ -1,8 +1,9 @@
-\<!-- ================= HEADER ================= -->
 
-\<div align="center">
+<!-- ================= HEADER ================= -->
 
-\<img src="assets/banner.png" width="100%" alt="Yashika Raj - Code, Secure, Innovate"/>
+<div align="center">
+
+<img src="assets/banner.png" width="100%" alt="Yashika Raj - Code, Secure, Innovate"/>
 
 # Hi, I'm Yashika Raj! 💜
 
@@ -10,10 +11,13 @@
 
 *Building meaningful things with code, curiosity and creativity.*
 
-\
+<a href="https://github.com/yashika2025">
+  <img src="https://img.shields.io/badge/GitHub-yashika2025-181717?style=for-the-badge&logo=github" />
+</a>
 
+<img src="https://komarev.com/ghpvc/?username=yashika2025&style=for-the-badge&color=b49ddb" alt="Profile Views"/>
 
-\</div>
+</div>
 
 ---
 
@@ -34,21 +38,21 @@ I enjoy building applications, exploring security, experimenting with AI and tur
 
 ## 🛠️ Tech Stack
 
-\<div align="center">
+<div align="center">
 
 ### Languages
 
-\<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Programming Languages"/>
 
 ### Frameworks & Development
 
-\<img src="[https://skillicons.dev/icons?i=react,django,vite,sqlite](https://skillicons.dev/icons?i=react,django,vite,sqlite)" />
+<img src="https://skillicons.dev/icons?i=react,django,vite,sqlite" alt="Development Technologies"/>
 
 ### Tools & Platforms
 
-\<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,postman](https://skillicons.dev/icons?i=git,github,linux,vscode,postman)" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" alt="Tools and Platforms"/>
 
-\</div>
+</div>
 
 **Also exploring:** SQL, Streamlit, Power BI, REST APIs, LLMs, RAG, Nmap and OWASP ZAP.
 
@@ -56,9 +60,9 @@ I enjoy building applications, exploring security, experimenting with AI and tur
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 💎 JewelDesk
 
@@ -75,8 +79,8 @@ A full-stack application designed around a real-world jewellery business.
 
 [View Repository →](https://github.com/yashika2025/JewelDesk)
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%" valign="top">
 
 ### 🤖 SwiftVisa
 
@@ -93,9 +97,11 @@ An AI-powered application for visa eligibility screening.
 
 [View Repository →](https://github.com/yashika2025/SwiftVisa)
 
-\</td> \</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%">
+<tr>
+<td width="50%" valign="top">
 
 ### 🛡️ CyberGuard
 
@@ -112,7 +118,8 @@ A security-focused platform combining AI assistance and threat-related informati
 
 [View Repository →](https://github.com/yashika2025/cyberguard)
 
-\</td> \<td width="50%">
+</td>
+<td width="50%" valign="top">
 
 ### 🔐 SafePass
 
@@ -129,9 +136,11 @@ Exploring responsible AI adoption in organizations.
 
 [View Repository →](https://github.com/yashika2025/SafePass)
 
-\</td> \</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%">
+<tr>
+<td width="50%" valign="top">
 
 ### 📊 Sales & Business Performance Analysis
 
@@ -148,8 +157,8 @@ Exploring business performance through data.
 
 [View Repository →](https://github.com/yashika2025/Sales-Business-Performance-Analysis)
 
-\</td>
-\<td width="50%">
+</td>
+<td width="50%" valign="top">
 
 ### 💰 Razorpay Buildathon
 
@@ -159,15 +168,15 @@ A collaborative buildathon project focused on financial integrity and problem-so
 
 [View Repository →](https://github.com/yashika2025/Razorpay_buildathon_2026)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 💼 Experience
 
-**Infosys Springboard – AI Intern**
+**Infosys Springboard – AI Intern**  
 *December 2025 – January 2026*
 
 - Worked on an AI-based visa eligibility screening project.
@@ -182,12 +191,12 @@ A collaborative buildathon project focused on financial integrity and problem-so
 
 ## 🏆 Achievements
 
-| Achievement                     | Recognition                                  |
-| ------------------------------- | -------------------------------------------- |
-| Eaton Pratibha Excellence Award | Winner – 2026                                |
-| Infosys Springboard             | Top 6 Hackathon / Problem-Solving Initiative |
-| TryHackMe                       | Top 1%                                       |
-| TryHackMe Rooms                 | 200+ completed                               |
+| Achievement | Recognition |
+|---|---|
+| Eaton Pratibha Excellence Award | Winner – 2026 |
+| Infosys Springboard | Top 6 Hackathon / Problem-Solving Initiative |
+| TryHackMe | Top 1% |
+| TryHackMe Rooms | 200+ completed |
 
 ---
 
@@ -204,17 +213,17 @@ A collaborative buildathon project focused on financial integrity and problem-so
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=yashika2025&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=yashika2025\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashika2025&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yashika2025&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yashika2025\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashika2025&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-\<br/>
+<br/>
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=yashika2025&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=yashika2025\&theme=tokyonight\&hide_border=true)" />
+<img width="90%" src="https://streak-stats.demolab.com?user=yashika2025&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
 ---
 
@@ -229,13 +238,14 @@ A collaborative buildathon project focused on financial integrity and problem-so
 
 ## 💌 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-
+<a href="https://github.com/yashika2025">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
 
 ### Thanks for visiting my profile! ✨
 
 *Always learning. Always building. Always curious.* 💜
 
-\</div>
-
+</div>

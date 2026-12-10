@@ -3,7 +3,7 @@
 
 
 
-# Hi, I'm Yashika Raj! 💜
+# Hi, I'm Yashika Raj! 
 
 ### Software Developer | Cybersecurity Enthusiast | AI & Data Explorer
 

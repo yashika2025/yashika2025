@@ -1,9 +1,7 @@
 
 <!-- ================= HEADER ================= -->
 
-<div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Yashika Raj - Code, Secure, Innovate"/>
 
 # Hi, I'm Yashika Raj! 💜
 
